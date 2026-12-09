@@ -79,7 +79,7 @@ let tempGranada = Number(prompt("¿Qué temperatura hay en Granada"));
 console.log("Ejemplo de resultado")
 console.log("Temperatura de Córdoba" +tempCordoba);
 console.log("Temperatura de Granada" +tempGranada);
-console.log("Diferencia:"+Math.abs(tempCordoba-tempGranada));*/
+console.log("Diferencia:"+Math.abs(tempCordoba-tempGranada));
 
 let numero1=Math.floor(Math.random()*6)+1;
 let numero2=Math.floor(Math.random()*6)+1;
@@ -95,8 +95,39 @@ console.log("Valor Máximo:" +Math.max(+numero1+numero2+numero3));
 console.log("Valor Minimo:" +Math.min(+numero1+numero2+numero3));
 
 
+let masAlto = Number(prompt("Dimer el numero más alto"))
+let masBajo = Number(prompt("Dimer el numero más bajo"))
+
+let uno = Math.floor(Math.random() * (masAlto - masBajo + 1)) + masBajo;
+let dos = Math.floor(Math.random() * (masAlto - masBajo + 1)) + masBajo;
+let tres = Math.floor(Math.random() * (masAlto - masBajo + 1)) + masBajo;
+
+console.log(uno)
+console.log(dos)
+console.log(tres)
+
+let plazaAutobus=50;
+let personas= Number(prompt("¿Cuantas personas irán a la excursión"));
+let numeroAutobuses= Math.ceil(personas/plazaAutobus);
+let plazasTotales=numeroAutobuses*plazasAutobus;
+let plazasLibres=plazasTotales-personas;
+
+console.log("Plazas del autobus:" + plazasAutobus);
+console.log("Personas que van a la excursión" + personas);
+console.log("Número de autobús necesario" + numeroAutobuses);
+console.log("Plazas Totales:" + plazasTotales);
+console.log("Plazas libres" + plazasLibres);*/
 
 
+let segundos = Number(prompt("Dime un número de segundos entero"))
+let minutos = Math.floor(segundos/60);
+let segundosrestantes = segundos%60;
+let horas = Math.floor(minutos/60);
+let minutosrestantes = minutos%60;
+
+console.log ("Horas:" + horas)
+console.log ("Minutos:" + minutosrestantes);
+console.log ("Segundos:" +segundosrestantes);
 
 
 
