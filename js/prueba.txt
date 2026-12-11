@@ -1,0 +1,29 @@
+/*-----------------------------------------
+Nombre: Inas Bettahi
+Fecha: 10/12/2026
+Módulo:MF0951- Integración de componentes software en páginas
+Unidad:UF1305- Programación con lenguajes de guión en pág web
+------------------------------------------------
+
+Analizamos un archivo:
+Solicita el nombre de un archivo, incluida su extensión.
+Obtén por separado el nombre y la extensión.
+Utiliza lastIndex() para localizar el último punto, y
+ a que el nombre del archivo podría contener varios. 
+----------------
+
+*/
+
+let archivo =prompt("Indica el nombre del archivo");
+let posicion=archivo.lastIndexOf(".");
+let nombre=archivo.substring(0,posicion);
+let extension=archivo.substring(posicion+1);
+
+console.log("Archivo: " +archivo);
+console.log("Nombre: " +nombre);
+console.log("Extensión: " +extension);
+console.log("Es una imagen JPG: " +(extension=="jpg"));
+console.log("Es una imagen PNG: "+(extension=="png"));
+console.log("Es una imagen SVG: "+(extension=="svg"));
+console.log("Es una imagen WEB: "+(extension=="web"));
+

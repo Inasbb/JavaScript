@@ -1,0 +1,46 @@
+/*-----------------------------
+Nombre: Inas Bettahi
+Fecha: 04/12/2026
+Módulo:MF0951- Integración de componentes software en páginas
+Unidad:UF1305- Programación con lenguajes de guión en pág web 
+----------------------------------
+Solicita el nombre de una persona y el número de pasos que ha realizado
+durante cinco días.
+Calcula el total de pasos, la media diaria, el mayor y el menor número de pasos 
+realizados en un día y la diferencia entre ambos.
+Suponiendo que cada paso equivale a 0,75 metros, 
+calcula la diferencia total recorrida en kilómetros.
+
+*/
+
+
+let nombre=prompt("Indica tu nombre: ");
+
+let pasosL=Number (prompt("Indica tus pasos del Lunes"));
+let pasosM=Number (prompt("Indica tus pasos del Martes"));
+let pasosX=Number (prompt("Indica tus pasos del Miércoles"));
+let pasosJ=Number (prompt("Indica tus pasos del Jueves"));
+let pasosV=Number (prompt("Indica tus pasos del Viernes"));
+let totalPasos=(pasosL+pasosM+pasosX+pasosJ+pasosV);
+let media=(totalPasos/5);
+let minimo=Math.max(pasosL,pasosM,pasosX,pasosJ,pasosV);
+let maximo=Math.min(pasosL,pasosM,pasosX,pasosJ,pasosV);
+
+
+console.log("Pasos del Lunes: " +pasosL);
+console.log("Pasos del Martes: " +pasosM);
+console.log("Pasos del Miércoles: " +pasosX);
+console.log("Pasos del Jueves: " +pasosJ);
+console.log("Pasos del Viernes: " +pasosV);
+console.log("-------------------");
+console.log("Total de pasos: " +totalPasos);
+console.log("Media: " +media);
+console.log("Mínimo: " +minimo);
+console.log("Máximo: " +maximo);
+console.log("diferencia: " +(maximo-minimo));
+console.log("Distancia recorrida: " +(totalPasos*0.75/1000)+"km");
+
+
+
+
+
