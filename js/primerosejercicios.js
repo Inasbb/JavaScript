@@ -96,7 +96,7 @@ console.log("====CÍRCULO====")
 
 console.log("Radio:" + radio + " cm")
 console.log("Área:" + area + " cm2")
-console.log("Perímetro:" + perimetro + " cm")*/
+console.log("Perímetro:" + perimetro + " cm")
 
 let caja=200;
 console.log("Importe de la caja es de 200€")
@@ -116,6 +116,8 @@ console.log("Dinero en caja:" +(caja+=venta3))
 
 let devolucion1 = Number(prompt("Importe de la devolución:"));
 console.log("La devolución es:" + devolucion1);
-console.log("Dinero en caja:" + (caja -= devolucion1));
+console.log("Dinero en caja:" + (caja -= devolucion1));*/
+
+
 
 
