@@ -128,15 +128,72 @@ if (numero == 0) {
   alert("El numero es negativo");
 } else {
   alert("El numero es positivo");
-}*/
+}
 
 
 
 let usuario = (prompt("Elige piedra, papel, o tijera"));
 
 let numeroAleatorio= Math.floor(Math.random() *3) +1;
-let eleccionOrdenador = "";
+let eleccionOrdenador = "";*/
 
+/*ESTRUCTURA SWITCH*/
 
+let nombre = prompt("¿Cuál es tu nombre?");
+let personaje = prompt(`Que personaje deseas:
+  Guerrero  
+  Mago
+  Arquero  
+  `).trim();
 
+let vidaJugador = 0;
+let fuerzaJugador = 0;
+let vidaEnemigo = 100;
+let fuerzaEnemigo = Math.floor(Math.random() * (40 - 20 + 1) + 20);
 
+switch (personaje.toLowerCase()) {
+  case "guerrero":
+    vidaJugador = 100;
+    fuerzaJugador = 30;
+    break;
+
+  case "mago":
+    vidaJugador = 80;
+    fuerzaJugador = 40;
+    break;
+
+  case "arquero":
+    vidaJugador = 90;
+    fuerzaJugador = 35;
+    break;
+
+  default:
+    console.log("No ha introducido una opción correcta");
+}
+
+console.log("Primera ronda");
+vidaEnemigo -= fuerzaJugador;
+
+console.log("la vida del enemigo quedo en: " + vidaEnemigo);
+vidaJugador -= fuerzaEnemigo;
+console.log("La vida del jugador quedo en: " + vidaJugador);
+
+if (vidaEnemigo === vidaJugador) {
+  console.log("Ha habido un empate:");
+} else if (vidaEnemigo > vidaJugador) {
+  (console.log("Ganó el enemigo:"));
+} else {
+  console.log(nombre + "GANASTE");
+}
+
+console.log(`
+  ==========ESTADISTICAS======
+  JUGADOR:
+  Vida: ${vidaJugador};
+  Fuerza: ${fuerzaJugador};
+  ----------------------------
+ENEMIGO
+Vida: ${vidaEnemigo};
+Fuerza: ${fuerzaEnemigo};
+
+  `);
