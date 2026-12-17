@@ -130,7 +130,12 @@ do {
 
 if (contrasena === null) {
   alert("No ha introducido ningun valor");
-}*/
+}
+
+
+
+
+
 
 let lanzamiento = 0;
 let suma = 0;
@@ -149,3 +154,101 @@ do {
     console.log(`Salida de lanzamiento ${suma}: Cruz`);
   }
 } while (lanzamiento != 1);
+
+
+
+
+
+
+
+let nombre;
+let precio;
+let contador=0;
+let acumulador=0;
+
+do{
+  nombre=prompt("introduzca el nombre del producto");
+  precio=Number(prompt("Introduzca su precio"));
+  contador++;
+  acumulador=acumulador+precio;
+  continuar = confirm("¿Deseas continuar con más productos?");
+
+  if (continuar) {
+    alert("Has decidido continuar");
+  } else {alert("Has cancelado la operción");
+
+  }
+} while(continuar);
+
+alert(`productos adquiridos ${contador} precio total: ${acumulador}`);
+
+
+
+
+
+
+let nombre;
+let precio;
+let contador=0;
+let acumulador=0;
+
+do{
+  nombre=prompt("introduzca el nombre del producto");
+  precio=Number(prompt("Introduzca su precio"));
+  contador++;
+  acumulador=acumulador+precio;
+  continuar = confirm("¿Deseas continuar con más productos?");
+  document.getElementById("compra").innerHTML+=`<p>${nombre}: ${precio.toFixed(2)}</p>`
+
+} while(continuar);
+
+  document.getElementById("compra").innerHTML+=`<p>==============================</p>
+  <P> Total de productos: ${contador}</p>
+  <p> Total precio : ${acumulador}</p>`
+
+
+
+
+
+
+let contador = 5;
+let secreto = Math.floor(Math.random() * 20) + 1;
+alert(secreto);
+let introducido;
+
+
+
+do {
+  introducido = prompt("Dime un número entre 1 y 20: ");
+console.log(introducido);
+
+
+  
+  if (introducido !== null) {
+    contador--;
+    if(introducido < secreto) {
+    alert(`El numero secreto es menor. Te quedan ${intentos} intentos`);
+  } else if (introducido < secreto) {
+    alert(`El numero secreto es mayor Te quedan ${intentos} intentos`);
+  } else {
+    alert("Lo adivinaste");
+  }
+} while (introducido !== null && contador > 0 && introducido != secreto)};
+
+
+
+for (let i = 1; i <= 5; i++) {
+  console.log(i);
+
+}
+
+let palabra = "JavaScript";
+for (let i = 0; i < palabra.length; i++) {
+  console.log(`Posición ${i} ${palabra.charAt(i)}`);
+}*/
+
+
+for (let i=0; i<=100;i+=3) {
+  console.log(i);
+
+}
