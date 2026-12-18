@@ -1,0 +1,42 @@
+/*-----------------------------------------
+Nombre: Inas Bettahi
+Fecha: 17/12/2026
+Módulo:MF0951- Integración de componentes software en páginas
+Unidad:UF1305- Programación con lenguajes de guión en pág web
+------------------------------------------------
+
+Solicita al ususario 10 numero enteros,
+Al finalizar indica cuantos son positivos,
+cuantos son negativos,
+y cuantos son iguales a cero.
+Calcula la suma de todos los números introducidos.*/
+
+let numero = 0;
+let positivo = 0;
+let negativo = 0;
+let cero = 0;
+let sumaTotal = 0;
+
+for (let i = 1; i <= 10; i++) {
+  numero = parseInt(prompt("Dime 10 numeros enteros: "));
+ sumaTotal = sumaTotal + numero;
+ 
+if (numero > 0) {
+  positivo++;
+} else if (numero < 0) {
+  negativo++;
+} else {
+  cero++;
+}
+
+}
+
+
+console.log(`
+    ========= RESULTADOS ===========
+    Numero positivo: ${positivo};
+    Numero negativo: ${negativo};
+    Ceros: ${cero};
+    Suma total: ${sumaTotal};
+
+    `);

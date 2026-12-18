@@ -245,10 +245,50 @@ for (let i = 1; i <= 5; i++) {
 let palabra = "JavaScript";
 for (let i = 0; i < palabra.length; i++) {
   console.log(`Posición ${i} ${palabra.charAt(i)}`);
-}*/
+}
 
 
 for (let i=0; i<=100;i+=3) {
   console.log(i);
 
+}
+
+
+
+
+
+let numero = Number(prompt("Dime un numero positivo: "));
+
+if (numero>0){
+
+console.log("Numero | Cuadrado | Cubo");
+
+for (let i=1; i <= numero; i++) {
+
+let cuadrado= i**2
+let cubo= i**3
+console.log(i+"|"+cuadrado+"|"+cubo)
+
+}
+} else { console.log("Introduce un numero positivo")}*/
+
+
+
+
+
+
+let numero = parseInt(prompt("Introduce un número entero entre 0 y 10"));
+let factoial = 1;
+if (numero == 0) {
+  console.log(`${numero}!=1`);
+}
+if (numero >= 0 && numero < 11) {
+  for (let i = 1; i <= numero; i++) {
+    factoial *= i;
+    console.log(`${numero}!= ${i}`);
+    alert(`El factorial de ${numero} =${factoial}`);
+  }
+  console.log(`${numero}!=${factoial}`);
+} else {
+  console.log("No has introducido un numero correcto");
 }
